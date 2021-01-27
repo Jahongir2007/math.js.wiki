@@ -188,8 +188,8 @@ With <code>sqrt</code>, you can calc the root value of the number. Write value i
   </tr>
   </table>
   
-### How to use attr get:val
-you can get a numeric value in any tag using the get:val attribute. Example:
+### How to use attr `get:val`
+you can get a numeric value in any tag using the `get:val` attribute. Example:
 
 ```markdown
 <!DOCTYPE html>
