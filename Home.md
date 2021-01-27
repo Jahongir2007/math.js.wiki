@@ -208,9 +208,8 @@ you can get a numeric value in any tag using the get:val attribute. Example:
 </html>
 ```
 ### How to use `per`, `sq` and `v` tags
-You can use the per tag to find the perimeter of a right rectangle. You can use the per tag to find the perimeter of a right rectangle. You enter the rectangular side values using the attributes p:a and p:b. You can use the sq tag to find the square of a right rectangle. You can use the per tag to find the perimeter of a right rectangle. You enter the rectangular side values using the attributes s:a and s:b. You can use the v tag to find the vocume of a paralapepidright rectangle. You enter the rectangular side values using the attributes v:s and v:h. Example:
-```markdown
-<!DOCTYPE html>
+You can use the `per` tag to find the perimeter of a right rectangle. You can use the `per` tag to find the perimeter of a right rectangle. You enter the rectangular side values using the attributes `p:a` and `p:b`. You can use the `sq` tag to find the square of a right rectangle. You can use the `per` tag to find the perimeter of a right rectangle. You enter the rectangular side values using the attributes `s:a` and `s:b`. You can use the `v` tag to find the vocume of a paralapepidright rectangle. You enter the rectangular side values using the attributes `v:s` and `v:h`. Example:
+```markdown<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -230,7 +229,7 @@ You can use the per tag to find the perimeter of a right rectangle. You can use 
 </html>
 ```
 ### How tu use `pow` tag
-You use the pow tag to find the level of any number. You use the pow tag to find the level of any number. You use the pow:grade attribute to enter the degree value. Example:
+You use the `pow` tag to find the level of any number. You use the pow tag to find the level of any number. You use the `pow:grade` attribute to enter the degree value. Example:
 ```
 <!DOCTYPE html>
 <html lang="en">
