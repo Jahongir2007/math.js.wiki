@@ -240,7 +240,7 @@ You can use the `per` tag to find the perimeter of a right rectangle. You can us
 </body> 
 </html>
 ```
-### How tu use `pow` tag
+### How to use `pow` tag
 You use the `pow` tag to find the level of any number. You use the pow tag to find the level of any number. You use the `pow:grade` attribute to enter the degree value. Example:
 ```
 <!DOCTYPE html>
@@ -260,6 +260,7 @@ You use the `pow` tag to find the level of any number. You use the pow tag to fi
 ```
 ### How to use `inq` tag
 indicates the small size of the number. Example:
+```markdown
 <!DOCTYPE html>
 <html lang="en">
 <head>
