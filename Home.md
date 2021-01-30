@@ -186,6 +186,18 @@ With <code>sqrt</code>, you can calc the root value of the number. Write value i
     <td><code>v</code></td>
     <td>Returns the vocume</td>
   </tr>
+         <tr>
+    <td><code>c</code></td>
+    <td>Returns the circumference</td>
+  </tr>
+<tr>
+    <td><code>sph</code></td>
+    <td>Returns the sphere</td>
+  </tr>
+<tr>
+    <td><code>inq</code></td>
+    <td>Returns the inequality</td>
+  </tr>
   </table>
   
 ### How to use attr `get:val`
@@ -237,12 +249,29 @@ You use the `pow` tag to find the level of any number. You use the pow tag to fi
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="mathjsv2.4.6.js"></script>
+    <script src="https://jahongir2007.github.io/math.js/mversion/math.2.5.4.min.js"<!--Online add-->></script>
     <title>Document</title>
 </head>
 <body>
   <pow get:val="8" pow:grade="2"></pow>
   <!--value: 64-->
+</body> 
+</html>
+```
+### How to use `inq` tag
+indicates the small size of the number. Example:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="mathjsv2.5.4.js"></script>
+    <title>Document</title>
+</head>
+<body>
+  <inq inq:val1="25" inq:val2="23"></inq>
+  <!--value: 25 number is large then 23-->
 </body> 
 </html>
 ```
